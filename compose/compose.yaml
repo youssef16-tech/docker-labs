@@ -1,0 +1,17 @@
+# docker run -d --name db -e POSTGRES_PASSWORD=practice -v data-names:/var/lib/postgresql/data postgres:16-alpine
+
+services:
+  db:
+    image: postgres:16-alpine
+    environment:
+      POSTGRES_PASSWORD: practice
+    volumes:
+      - data-names:/var/lib/postgresql/data
+
+  web:
+   image: adminer
+   ports:
+      - "8084:8080"
+
+volumes:
+  data-names:
