@@ -12,5 +12,6 @@ docker compose down (the data stays, because container deleted but the data stil
 ## What I learned
 - ports: port on my machine : where web listens inside the container
 - without ports, web is still running, but my browser can't reach it
-
+- Old commits stay public: anyone can read a leaked password there, even without signing in
+- Changing .env is not enough: Postgres reads it only on the first start, then uses the password saved in the volume
 
