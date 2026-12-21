@@ -1,0 +1,14 @@
+services:
+  db:
+    image: postgres:16-alpine
+    environment:
+      POSTGRES_PASSWORD: test
+    volumes:
+      - pgdata:/var/lib/postgresql/data
+  web:
+       image: adminer
+       ports:
+            - "8086:8080"
+
+volumes:
+  pgdata:
