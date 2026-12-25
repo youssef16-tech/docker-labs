@@ -15,6 +15,8 @@ Hands-on Docker labs I build while learning DevOps, one small lab per concept, a
 | [break-it](break-it/) | I fixed 3 bugs: the script had no execute permission, it asked for bash but alpine only has sh, and the mount needed a full path |
 | [conflict-lab](conflict-lab/) | A merge conflict happens when two branches change the same lines to different values; I fixed it by choosing the right value, then `git add` and `git commit` |
 | [exam3](exam3/) | I wrote this Compose file for my Stage 3 exam; the volume `pgdata` became `exam3_pgdata` because Compose puts the folder name in front |
+| [dockerignore](dockerignore/) | Keeps files I don't want, like `.env`, out of the image, so they never reach Docker Hub |
+
 
 ## How to run a lab
 
