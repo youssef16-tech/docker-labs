@@ -9,6 +9,12 @@ Hands-on Docker labs I build while learning DevOps, one small lab per concept, a
 | [site-image](site-image/) | Packs a static `index.html` into an `nginx:alpine` image, so the page lives inside the image instead of a mounted folder |
 | [layer-order](layer-order/) | Same 3 Dockerfile lines in two orders; after editing the script, A rebuilds in **5.5s** and B in **0.6s** because `RUN apk add curl` stays cached |
 | [exam2](exam2/) | An alpine image with a `sh` script that counts the lines of `/data/notes.txt`, read through a read-only `-v` mount |
+| [wait-db](wait-db/) | `web` waits for `db` until `db` is healthy |
+| [healthcheck](healthcheck/) | When the page is deleted, the container is still running but it becomes `unhealthy` |
+| [compose](compose/) | One file starts 2 containers with one command: Postgres keeps the data and Adminer shows it in the browser |
+| [break-it](break-it/) | I fixed 3 bugs: the script had no execute permission, it asked for bash but alpine only has sh, and the mount needed a full path |
+| [conflict-lab](conflict-lab/) | A merge conflict happens when two branches change the same lines to different values; I fixed it by choosing the right value, then `git add` and `git commit` |
+| [exam3](exam3/) | I wrote this Compose file for my Stage 3 exam; the volume `pgdata` became `exam3_pgdata` because Compose puts the folder name in front |
 
 ## How to run a lab
 
