@@ -16,7 +16,7 @@ Hands-on Docker labs I build while learning DevOps, one small lab per concept, a
 | [conflict-lab](conflict-lab/) | A merge conflict happens when two branches change the same lines to different values; I fixed it by choosing the right value, then `git add` and `git commit` |
 | [exam3](exam3/) | I wrote this Compose file for my Stage 3 exam; the volume `pgdata` became `exam3_pgdata` because Compose puts the folder name in front |
 | [dockerignore](dockerignore/) | Keeps files I don't want, like `.env`, out of the image, so they never reach Docker Hub |
-
+| [non-root_user](non-root_user/) | Without `USER` the container runs as root, so I added `USER ali` to make it safer |
 
 ## How to run a lab
 
