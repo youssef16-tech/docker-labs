@@ -1,0 +1,5 @@
+FROM golang:alpine
+WORKDIR /src
+COPY main.go .
+RUN go build -o app main.go
+CMD ["/src/app"]
