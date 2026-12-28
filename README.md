@@ -18,7 +18,7 @@ Hands-on Docker labs I build while learning DevOps, one small lab per concept, a
 | [dockerignore](dockerignore/) | Keeps files I don't want, like `.env`, out of the image, so they never reach Docker Hub |
 | [non-root_user](non-root_user/) | Without `USER` the container runs as root, so I added `USER ali` to make it safer |
 | [multistage](multistage/) | I used two stages so the compiler doesn't ship, and the image went from 428 MB to 16.7 MB |
-
+| [limits](limits/) | A container over its memory limit gets killed, but over its CPU limit it only gets slower. |
 ## How to run a lab
 
 **site-image** (web page on port 8083):
