@@ -19,6 +19,8 @@ Hands-on Docker labs I build while learning DevOps, one small lab per concept, a
 | [non-root_user](non-root_user/) | Without `USER` the container runs as root, so I added `USER ali` to make it safer |
 | [multistage](multistage/) | I used two stages so the compiler doesn't ship, and the image went from 428 MB to 16.7 MB |
 | [limits](limits/) | A container over its memory limit gets killed, but over its CPU limit it only gets slower. |
+| [image-scan](image-scan/) | I scanned `nginx:alpine` with trivy and went from 23 HIGH holes to 0 by upgrading its packages |
+
 ## How to run a lab
 
 **site-image** (web page on port 8083):
