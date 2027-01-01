@@ -57,3 +57,6 @@ docker run --rm -v "$PWD/data:/data:ro" exam2
 - **Build context:** the `.` in `docker build .` is the folder Docker receives. `COPY` can only use files inside it.
 - **Layer cache:** changing one layer rebuilds every layer after it, so rarely-changing steps go first and often-edited files go last.
 - **Image vs mount:** `COPY` freezes a copy of a file into the image (it needs a rebuild to update), while `-v` is a live window to a folder on the host.
+- **Rebuild:** the image holds its own copy of my code. After I change a file I must build again, and if `COPY` says `CACHED`, my change didn't go in.
+- **Volumes:** my rows are saved in a named volume, outside the container. `docker compose down` keeps them, and `down -v` destroys them.
+- **502:** if nginx shows a 502, the proxy is alive, because it sent the response. So I check the container behind it first.
